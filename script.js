@@ -14,11 +14,10 @@
 
 const data1 = ['Иван', 'Иванов', 'Отдел разработки', 'Программист', 2000];
 
-const [name1, surname1, department1, position1, salary1] = data1;
-
-console.log(name1, surname1, department1, position1, salary1);
-
-
+function func1([name1,surname1,department1,position1,salary1]) {
+    console.log(name1,surname1,department1,position1,salary1)
+}
+func1(data1)
 
 // const data = ["Иван", "Иванов", "Отдел разработки", "Программист", 2000];
 // function func(emp){
@@ -30,9 +29,10 @@ console.log(name1, surname1, department1, position1, salary1);
 // func(data);
 
 const data2 = ["Иван", "Иванов", "Отдел разработки", "Программист", 2000];
-const [name2, surname2, info2] = data2
-console.log(name2, surname2, info2)
-
+function func2([name2,surname2,info2]) {
+    console.log(name2,surname2,info2)
+}
+func2(data2)
 
 
 
@@ -53,9 +53,13 @@ console.log(name2, surname2, info2)
 // }
 // func(data);
 
-const data3 = ["Иван", "Иванов", "Отдел разработки"]
-const [name3, surname3, department3, position3 = "Junior"] = data3
-console.log(name3, surname3, department3, position3);
+const data3 = ['Иван', 'Иванов', 'Отдел разработки'];
+
+function func3([name3, surname3, department3, position3 = 'Junior']) {
+    console.log(name3, surname3, department3, position3);
+}
+
+func3(data3);
 
 
 
@@ -81,6 +85,8 @@ const data = {
     height: 500
 };
 
+function func({ color, width, height }) {
+    console.log(color, width, height);
+}
 
-const { color, width, height } = data
-console.log(color, width, height);
+func(data)
